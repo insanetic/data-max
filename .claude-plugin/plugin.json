@@ -1,0 +1,10 @@
+{
+  "name": "data-max",
+  "description": "Work with data end to end: review raw exports for warehouse readiness and cleanse them, transform them into clean warehouse-ready tables, and author versioned, DSL-compatible metric (data cube) and dimension definitions.",
+  "version": "1.0.0",
+  "author": { "name": "Stanislav Schmidt", "email": "stanislav.schmidt90@googlemail.com" },
+  "homepage": "https://github.com/insanetic/data-max",
+  "repository": "https://github.com/insanetic/data-max",
+  "license": "MIT",
+  "keywords": ["data", "analytics", "data-warehouse", "bigquery", "metrics", "kpi", "etl", "csv"]
+}

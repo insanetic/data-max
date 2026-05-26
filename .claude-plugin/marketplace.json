@@ -1,0 +1,23 @@
+{
+  "name": "data-max",
+  "owner": {
+    "name": "Stanislav Schmidt",
+    "email": "stanislav.schmidt90@googlemail.com"
+  },
+  "metadata": {
+    "description": "Skills for working with data end to end: cleanse and pare down messy exports, review and transform data models into warehouse-ready tables, and author DSL-compatible metric definitions.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "data-max",
+      "source": "./",
+      "category": "data",
+      "description": "Work with data end to end: review and cleanse raw exports, transform them into warehouse-ready tables, and author versioned, DSL-compatible metric and dimension definitions.",
+      "author": {
+        "name": "Stanislav Schmidt",
+        "email": "stanislav.schmidt90@googlemail.com"
+      }
+    }
+  ]
+}

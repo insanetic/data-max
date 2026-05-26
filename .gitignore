@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Editor / local
+.idea/
+.vscode/
+*.swp
+
+# Local Claude Code state (keep marketplace + plugin manifests tracked)
+.claude/settings.local.json
